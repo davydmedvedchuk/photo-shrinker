@@ -2,6 +2,8 @@
 
 ![Photo shrinker: PNG goes in, JPG comes out](docs/banner.jpg)
 
+> **Test version.** This app is live, but I have not checked it myself yet. If you want to use it, keep that in mind.
+
 Resize, compress and convert photos in your browser. Nothing is uploaded.
 
 **[Open the app](https://davydmedvedchuk.github.io/photo-shrinker/)** · **[Website](https://davydmedvedchuk.github.io/photo-shrinker/about/)**
